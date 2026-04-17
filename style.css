@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffdf5;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+  background: #ffe98a;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.flower-card {
+  background: white;
+  border: 2px solid #f2d85c;
+  padding: 20px;
+  min-width: 180px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
